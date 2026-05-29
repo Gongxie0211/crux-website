@@ -1,26 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;600&display=swap');
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-crux-black: #0A0A0A;
+  --color-crux-gold: #C9A84C;
+  --color-crux-navy: #1C2B3A;
+  --color-crux-offwhite: #F5F3EF;
+  --color-crux-gray: #8C8C8C;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #0A0A0A;
+  color: #F5F3EF;
+  font-family: 'Inter', 'Noto Sans JP', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display-en {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-display-jp {
+  font-family: 'Noto Serif JP', serif;
+}
+
+.font-body-jp {
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+.gold-line {
+  border-top: 1px solid #C9A84C;
+}
+
+.gold-line-left {
+  border-left: 2px solid #C9A84C;
 }
